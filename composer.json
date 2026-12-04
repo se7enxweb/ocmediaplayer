@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocmediaplayer-ls",
-    "description": "Opencontent Media Player",
+    "name": "se7enxweb/ocmediaplayer",
+    "description": "Plays audio and video files in Exponential pages.",
     "type": "exponential-extension",
     "authors": [        
         {
